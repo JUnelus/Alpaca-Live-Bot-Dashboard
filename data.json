@@ -1,6 +1,6 @@
 {
  "public": true,
- "generated_at": "2026-11-30T15:29:42+00:00",
+ "generated_at": "2026-11-30T17:10:30+00:00",
  "trading_day": "2026-11-30",
  "live_since": "2026-09-28",
  "status": {
@@ -10,18 +10,18 @@
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.0,
-  "cumulative_return_pct": -0.39,
-  "fee_share_pct": 73,
-  "open_positions": 3
+  "daily_return_pct": 0.005,
+  "cumulative_return_pct": -0.385,
+  "fee_share_pct": 74,
+  "open_positions": 2
  },
  "stats": {
-  "trades_total": 80,
-  "wins": 35,
-  "win_rate_pct": 43.8,
-  "current_rules_trades": 36,
+  "trades_total": 81,
+  "wins": 36,
+  "win_rate_pct": 44.4,
+  "current_rules_trades": 37,
   "current_rules_stopouts": 3,
-  "current_rules_avg_pct": -0.24
+  "current_rules_avg_pct": -0.17
  },
  "today": {
   "run_at": "2026-11-30T15:29:34.941442+00:00",
@@ -114,15 +114,15 @@
     "symbol": "AAPL",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.65,
     "rules": "current"
    },
    {
     "date": "2026-11-30",
     "symbol": "NVDA",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": 0.06,
+    "exit": "Take-profit",
+    "status": "closed",
+    "pnl_pct": 2.22,
     "rules": "current"
    },
    {
@@ -130,22 +130,18 @@
     "symbol": "WMT",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": -0.01,
+    "pnl_pct": -0.31,
     "rules": "current"
    }
   ],
   "positions": [
    {
     "symbol": "AAPL",
-    "unrealized_pct": 0.0
-   },
-   {
-    "symbol": "NVDA",
-    "unrealized_pct": 0.06
+    "unrealized_pct": -0.65
    },
    {
     "symbol": "WMT",
-    "unrealized_pct": -0.01
+    "unrealized_pct": -0.31
    }
   ]
  },
@@ -505,8 +501,8 @@
   {
    "date": "2026-11-30",
    "trades": 3,
-   "daily_return_pct": -0.0,
-   "cumulative_return_pct": -0.39,
+   "daily_return_pct": 0.005,
+   "cumulative_return_pct": -0.385,
    "note": "",
    "finalized": false
   }
@@ -1157,15 +1153,15 @@
    "symbol": "AAPL",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": 0.0,
+   "pnl_pct": -0.65,
    "rules": "current"
   },
   {
    "date": "2026-11-30",
    "symbol": "NVDA",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": 0.06,
+   "exit": "Take-profit",
+   "status": "closed",
+   "pnl_pct": 2.22,
    "rules": "current"
   },
   {
@@ -1173,7 +1169,7 @@
    "symbol": "WMT",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": -0.01,
+   "pnl_pct": -0.31,
    "rules": "current"
   }
  ]
