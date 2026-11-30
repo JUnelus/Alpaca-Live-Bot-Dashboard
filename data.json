@@ -1,11 +1,11 @@
 {
  "public": true,
- "generated_at": "2026-11-30T19:10:20+00:00",
+ "generated_at": "2026-11-30T20:04:20+00:00",
  "trading_day": "2026-11-30",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-11-30",
   "positions_live": true
  },
@@ -13,15 +13,15 @@
   "daily_return_pct": 0.015,
   "cumulative_return_pct": -0.375,
   "fee_share_pct": 76,
-  "open_positions": 2
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 81,
-  "wins": 36,
-  "win_rate_pct": 44.4,
-  "current_rules_trades": 37,
+  "trades_total": 83,
+  "wins": 37,
+  "win_rate_pct": 44.6,
+  "current_rules_trades": 39,
   "current_rules_stopouts": 3,
-  "current_rules_avg_pct": -0.17
+  "current_rules_avg_pct": -0.16
  },
  "today": {
   "run_at": "2026-11-30T15:29:34.941442+00:00",
@@ -112,9 +112,9 @@
    {
     "date": "2026-11-30",
     "symbol": "AAPL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.25,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.23,
     "rules": "current"
    },
    {
@@ -128,22 +128,13 @@
    {
     "date": "2026-11-30",
     "symbol": "WMT",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": 0.22,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": 0.25,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "AAPL",
-    "unrealized_pct": -0.25
-   },
-   {
-    "symbol": "WMT",
-    "unrealized_pct": 0.22
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -504,7 +495,7 @@
    "daily_return_pct": 0.015,
    "cumulative_return_pct": -0.375,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1151,9 +1142,9 @@
   {
    "date": "2026-11-30",
    "symbol": "AAPL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.25,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.23,
    "rules": "current"
   },
   {
@@ -1167,9 +1158,9 @@
   {
    "date": "2026-11-30",
    "symbol": "WMT",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": 0.22,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": 0.25,
    "rules": "current"
   }
  ]
