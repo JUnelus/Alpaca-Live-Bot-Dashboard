@@ -1,11 +1,11 @@
 {
  "public": true,
- "generated_at": "2026-12-02T19:13:55+00:00",
+ "generated_at": "2026-12-02T20:05:32+00:00",
  "trading_day": "2026-12-02",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-02",
   "positions_live": true
  },
@@ -489,7 +489,7 @@
    "daily_return_pct": -0.0,
    "cumulative_return_pct": -0.39,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
