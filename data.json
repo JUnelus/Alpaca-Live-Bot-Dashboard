@@ -1,12 +1,12 @@
 {
  "public": true,
- "generated_at": "2026-12-03T20:05:05+00:00",
- "trading_day": "2026-12-03",
+ "generated_at": "2026-12-04T15:29:14+00:00",
+ "trading_day": "2026-12-04",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-03",
+  "day_finalized": false,
+  "last_run_day": "2026-12-04",
   "positions_live": true
  },
  "account": {
@@ -24,70 +24,68 @@
   "current_rules_avg_pct": -0.16
  },
  "today": {
-  "run_at": "2026-12-03T15:36:24.736224+00:00",
+  "run_at": "2026-12-04T15:29:05.840433+00:00",
   "market_filter_blocked": [
-   "AAPL",
-   "NVDA",
-   "LLY",
+   "GOOGL",
+   "MSFT",
+   "VTI",
    "BTC/USD",
-   "JPM",
-   "V",
-   "XOM"
+   "JPM"
   ],
   "decisions": [
    {
     "symbol": "AAPL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -1.84,
-    "why": "Market filter: SPY -0.31% at entry is below -0.3%; dip buy skipped",
-    "outcome": "Held"
-   },
-   {
-    "symbol": "NVDA",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": -1.92,
-    "why": "Market filter: SPY -0.31% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": 0.21,
+    "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "GOOGL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.27,
-    "why": "Wait for better value entry",
+    "day_change_percent": -1.9,
+    "why": "Market filter: QQQ -2.66% at entry is below -0.3%; dip buy skipped",
+    "outcome": "Held"
+   },
+   {
+    "symbol": "MSFT",
+    "signal": "hold",
+    "confidence": 0.55,
+    "day_change_percent": -3.33,
+    "why": "Market filter: QQQ -2.66% at entry is below -0.3%; dip buy skipped",
     "outcome": "Held"
    },
    {
     "symbol": "VTI",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.25,
-    "why": "Wait for better value entry",
+    "day_change_percent": -1.15,
+    "why": "Market filter: QQQ -2.66% at entry is below -0.3%; dip buy skipped",
     "outcome": "Held"
    },
    {
     "symbol": "LLY",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -1.41,
-    "why": "Market filter: SPY -0.31% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": 1.72,
+    "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "BTC/USD",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -7.83,
-    "why": "Market filter: SPY -0.31% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": -3.41,
+    "why": "Market filter: QQQ -2.66% at entry is below -0.3%; dip buy skipped",
     "outcome": "Held"
    },
    {
     "symbol": "WMT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.03,
+    "day_change_percent": 1.96,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -95,24 +93,24 @@
     "symbol": "JPM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -1.53,
-    "why": "Market filter: SPY -0.31% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": -0.75,
+    "why": "Market filter: QQQ -2.66% at entry is below -0.3%; dip buy skipped",
     "outcome": "Held"
    },
    {
     "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.89,
-    "why": "Market filter: SPY -0.31% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": 1.04,
+    "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "XOM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.65,
-    "why": "Market filter: SPY -0.31% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": 0.07,
+    "why": "Wait for better value entry",
     "outcome": "Held"
    }
   ],
@@ -503,6 +501,14 @@
    "cumulative_return_pct": -0.39,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-04",
+   "trades": 0,
+   "daily_return_pct": -0.0,
+   "cumulative_return_pct": -0.39,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
