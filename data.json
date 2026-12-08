@@ -1,19 +1,19 @@
 {
  "public": true,
- "generated_at": "2026-12-07T20:03:40+00:00",
- "trading_day": "2026-12-07",
+ "generated_at": "2026-12-08T15:29:45+00:00",
+ "trading_day": "2026-12-08",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-07",
+  "day_finalized": false,
+  "last_run_day": "2026-12-08",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.0,
-  "cumulative_return_pct": -0.39,
-  "fee_share_pct": 78,
-  "open_positions": 0
+  "daily_return_pct": -0.005,
+  "cumulative_return_pct": -0.395,
+  "fee_share_pct": 77,
+  "open_positions": 2
  },
  "stats": {
   "trades_total": 86,
@@ -24,33 +24,30 @@
   "current_rules_avg_pct": -0.16
  },
  "today": {
-  "run_at": "2026-12-07T15:29:21.634666+00:00",
-  "market_filter_blocked": [
-   "VTI",
-   "JPM"
-  ],
+  "run_at": "2026-12-08T15:29:35.017675+00:00",
+  "market_filter_blocked": [],
   "decisions": [
    {
     "symbol": "AAPL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.89,
+    "day_change_percent": 0.81,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "GOOGL",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": 1.53,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.78,
+    "day_change_percent": -0.59,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
    },
    {
     "symbol": "MSFT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.32,
+    "day_change_percent": 2.13,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -58,15 +55,15 @@
     "symbol": "VTI",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.61,
-    "why": "Market filter: QQQ -1.27% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": 0.22,
+    "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "LLY",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.22,
+    "day_change_percent": 0.59,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -74,31 +71,31 @@
     "symbol": "WMT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.12,
+    "day_change_percent": 0.61,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "BTC/USD",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": 1.27,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.85,
+    "day_change_percent": -1.46,
+    "why": "DCA buy: quality asset on a mild dip. Skipped: unable to guarantee broker-side protective stop placement for BTC/USD.",
+    "outcome": "Skipped"
    },
    {
     "symbol": "JPM",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": -0.55,
-    "why": "Market filter: QQQ -1.27% at entry is below -0.3%; dip buy skipped",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.82,
+    "day_change_percent": -0.92,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
    },
    {
     "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.56,
+    "day_change_percent": 0.53,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -106,13 +103,39 @@
     "symbol": "XOM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.05,
+    "day_change_percent": 0.23,
     "why": "Wait for better value entry",
     "outcome": "Held"
    }
   ],
-  "trades": [],
-  "positions": []
+  "trades": [
+   {
+    "date": "2026-12-08",
+    "symbol": "GOOGL",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.02,
+    "rules": "current"
+   },
+   {
+    "date": "2026-12-08",
+    "symbol": "JPM",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": 0.01,
+    "rules": "current"
+   }
+  ],
+  "positions": [
+   {
+    "symbol": "GOOGL",
+    "unrealized_pct": -0.02
+   },
+   {
+    "symbol": "JPM",
+    "unrealized_pct": 0.01
+   }
+  ]
  },
  "history": [
   {
@@ -514,6 +537,14 @@
    "cumulative_return_pct": -0.39,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-08",
+   "trades": 2,
+   "daily_return_pct": -0.005,
+   "cumulative_return_pct": -0.395,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
@@ -1203,6 +1234,22 @@
    "exit": "3 PM close-out",
    "status": "closed",
    "pnl_pct": -0.25,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-08",
+   "symbol": "GOOGL",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.02,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-08",
+   "symbol": "JPM",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": 0.01,
    "rules": "current"
   }
  ]
