@@ -1,6 +1,6 @@
 {
  "public": true,
- "generated_at": "2026-12-08T17:09:55+00:00",
+ "generated_at": "2026-12-08T19:09:49+00:00",
  "trading_day": "2026-12-08",
  "live_since": "2026-09-28",
  "status": {
@@ -114,7 +114,7 @@
     "symbol": "GOOGL",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": 0.0,
+    "pnl_pct": 0.32,
     "rules": "current"
    },
    {
@@ -129,7 +129,7 @@
   "positions": [
    {
     "symbol": "GOOGL",
-    "unrealized_pct": 0.0
+    "unrealized_pct": 0.32
    }
   ]
  },
@@ -1237,7 +1237,7 @@
    "symbol": "GOOGL",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": 0.0,
+   "pnl_pct": 0.32,
    "rules": "current"
   },
   {
