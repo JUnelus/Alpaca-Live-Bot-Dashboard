@@ -1,6 +1,6 @@
 {
  "public": true,
- "generated_at": "2026-12-08T15:29:45+00:00",
+ "generated_at": "2026-12-08T17:09:55+00:00",
  "trading_day": "2026-12-08",
  "live_since": "2026-09-28",
  "status": {
@@ -10,18 +10,18 @@
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.005,
-  "cumulative_return_pct": -0.395,
-  "fee_share_pct": 77,
-  "open_positions": 2
+  "daily_return_pct": -0.025,
+  "cumulative_return_pct": -0.415,
+  "fee_share_pct": 73,
+  "open_positions": 1
  },
  "stats": {
-  "trades_total": 86,
+  "trades_total": 87,
   "wins": 38,
-  "win_rate_pct": 44.2,
-  "current_rules_trades": 42,
-  "current_rules_stopouts": 3,
-  "current_rules_avg_pct": -0.16
+  "win_rate_pct": 43.7,
+  "current_rules_trades": 43,
+  "current_rules_stopouts": 4,
+  "current_rules_avg_pct": -0.2
  },
  "today": {
   "run_at": "2026-12-08T15:29:35.017675+00:00",
@@ -114,26 +114,22 @@
     "symbol": "GOOGL",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": -0.02,
+    "pnl_pct": 0.0,
     "rules": "current"
    },
    {
     "date": "2026-12-08",
     "symbol": "JPM",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": 0.01,
+    "exit": "2% stop",
+    "status": "closed",
+    "pnl_pct": -1.99,
     "rules": "current"
    }
   ],
   "positions": [
    {
     "symbol": "GOOGL",
-    "unrealized_pct": -0.02
-   },
-   {
-    "symbol": "JPM",
-    "unrealized_pct": 0.01
+    "unrealized_pct": 0.0
    }
   ]
  },
@@ -541,8 +537,8 @@
   {
    "date": "2026-12-08",
    "trades": 2,
-   "daily_return_pct": -0.005,
-   "cumulative_return_pct": -0.395,
+   "daily_return_pct": -0.025,
+   "cumulative_return_pct": -0.415,
    "note": "",
    "finalized": false
   }
@@ -1241,15 +1237,15 @@
    "symbol": "GOOGL",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": -0.02,
+   "pnl_pct": 0.0,
    "rules": "current"
   },
   {
    "date": "2026-12-08",
    "symbol": "JPM",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": 0.01,
+   "exit": "2% stop",
+   "status": "closed",
+   "pnl_pct": -1.99,
    "rules": "current"
   }
  ]
