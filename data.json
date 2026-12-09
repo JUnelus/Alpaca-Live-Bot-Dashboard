@@ -1,27 +1,27 @@
 {
  "public": true,
- "generated_at": "2026-12-09T19:10:43+00:00",
+ "generated_at": "2026-12-09T20:04:54+00:00",
  "trading_day": "2026-12-09",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-09",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.02,
-  "cumulative_return_pct": -0.435,
+  "daily_return_pct": -0.025,
+  "cumulative_return_pct": -0.44,
   "fee_share_pct": 72,
-  "open_positions": 3
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 88,
+  "trades_total": 91,
   "wins": 38,
-  "win_rate_pct": 43.2,
-  "current_rules_trades": 44,
+  "win_rate_pct": 41.8,
+  "current_rules_trades": 47,
   "current_rules_stopouts": 4,
-  "current_rules_avg_pct": -0.2
+  "current_rules_avg_pct": -0.22
  },
  "today": {
   "run_at": "2026-12-09T15:33:34.212761+00:00",
@@ -112,42 +112,29 @@
    {
     "date": "2026-12-09",
     "symbol": "AAPL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.7,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.58,
     "rules": "current"
    },
    {
     "date": "2026-12-09",
     "symbol": "GOOGL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.62,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.35,
     "rules": "current"
    },
    {
     "date": "2026-12-09",
     "symbol": "MSFT",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.89,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.9,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "AAPL",
-    "unrealized_pct": -0.7
-   },
-   {
-    "symbol": "GOOGL",
-    "unrealized_pct": -0.62
-   },
-   {
-    "symbol": "MSFT",
-    "unrealized_pct": -0.9
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -561,10 +548,10 @@
   {
    "date": "2026-12-09",
    "trades": 3,
-   "daily_return_pct": -0.02,
-   "cumulative_return_pct": -0.435,
+   "daily_return_pct": -0.025,
+   "cumulative_return_pct": -0.44,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1275,25 +1262,25 @@
   {
    "date": "2026-12-09",
    "symbol": "AAPL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.7,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.58,
    "rules": "current"
   },
   {
    "date": "2026-12-09",
    "symbol": "GOOGL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.62,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.35,
    "rules": "current"
   },
   {
    "date": "2026-12-09",
    "symbol": "MSFT",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.89,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.9,
    "rules": "current"
   }
  ]
