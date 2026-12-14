@@ -1,6 +1,6 @@
 {
  "public": true,
- "generated_at": "2026-12-14T17:11:52+00:00",
+ "generated_at": "2026-12-14T19:11:58+00:00",
  "trading_day": "2026-12-14",
  "live_since": "2026-09-28",
  "status": {
@@ -10,9 +10,9 @@
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.015,
-  "cumulative_return_pct": -0.455,
-  "fee_share_pct": 74,
+  "daily_return_pct": -0.02,
+  "cumulative_return_pct": -0.46,
+  "fee_share_pct": 73,
   "open_positions": 3
  },
  "stats": {
@@ -114,7 +114,7 @@
     "symbol": "MSFT",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": -0.32,
+    "pnl_pct": -1.06,
     "rules": "current"
    },
    {
@@ -122,7 +122,7 @@
     "symbol": "WMT",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": -0.21,
+    "pnl_pct": -0.25,
     "rules": "current"
    },
    {
@@ -130,22 +130,22 @@
     "symbol": "JPM",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": -1.17,
+    "pnl_pct": -0.87,
     "rules": "current"
    }
   ],
   "positions": [
    {
     "symbol": "JPM",
-    "unrealized_pct": -1.17
+    "unrealized_pct": -0.87
    },
    {
     "symbol": "MSFT",
-    "unrealized_pct": -0.32
+    "unrealized_pct": -1.06
    },
    {
     "symbol": "WMT",
-    "unrealized_pct": -0.21
+    "unrealized_pct": -0.25
    }
   ]
  },
@@ -585,8 +585,8 @@
   {
    "date": "2026-12-14",
    "trades": 3,
-   "daily_return_pct": -0.015,
-   "cumulative_return_pct": -0.455,
+   "daily_return_pct": -0.02,
+   "cumulative_return_pct": -0.46,
    "note": "",
    "finalized": false
   }
@@ -1349,7 +1349,7 @@
    "symbol": "MSFT",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": -0.32,
+   "pnl_pct": -1.06,
    "rules": "current"
   },
   {
@@ -1357,7 +1357,7 @@
    "symbol": "WMT",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": -0.21,
+   "pnl_pct": -0.25,
    "rules": "current"
   },
   {
@@ -1365,7 +1365,7 @@
    "symbol": "JPM",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": -1.17,
+   "pnl_pct": -0.87,
    "rules": "current"
   }
  ]
