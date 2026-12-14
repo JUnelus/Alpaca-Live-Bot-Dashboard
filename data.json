@@ -1,19 +1,19 @@
 {
  "public": true,
- "generated_at": "2026-12-11T20:04:20+00:00",
- "trading_day": "2026-12-11",
+ "generated_at": "2026-12-14T15:34:13+00:00",
+ "trading_day": "2026-12-14",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-11",
+  "day_finalized": false,
+  "last_run_day": "2026-12-14",
   "positions_live": true
  },
  "account": {
   "daily_return_pct": 0.0,
   "cumulative_return_pct": -0.44,
-  "fee_share_pct": 74,
-  "open_positions": 0
+  "fee_share_pct": 76,
+  "open_positions": 3
  },
  "stats": {
   "trades_total": 94,
@@ -24,30 +24,30 @@
   "current_rules_avg_pct": -0.2
  },
  "today": {
-  "run_at": "2026-12-11T15:33:20.741074+00:00",
+  "run_at": "2026-12-14T15:34:06.040889+00:00",
   "market_filter_blocked": [],
   "decisions": [
    {
     "symbol": "AAPL",
-    "signal": "buy",
-    "confidence": 0.77,
-    "day_change_percent": -0.49,
-    "why": "DCA buy: quality asset on a mild dip",
-    "outcome": "Bought"
+    "signal": "hold",
+    "confidence": 0.55,
+    "day_change_percent": -0.07,
+    "why": "Wait for better value entry",
+    "outcome": "Held"
    },
    {
     "symbol": "GOOGL",
-    "signal": "buy",
-    "confidence": 1.0,
-    "day_change_percent": -2.15,
-    "why": "DCA buy: quality asset on a deep pullback",
-    "outcome": "Bought"
+    "signal": "hold",
+    "confidence": 0.55,
+    "day_change_percent": 1.41,
+    "why": "Wait for better value entry",
+    "outcome": "Held"
    },
    {
     "symbol": "MSFT",
     "signal": "buy",
-    "confidence": 0.75,
-    "day_change_percent": -0.36,
+    "confidence": 0.8,
+    "day_change_percent": -0.65,
     "why": "DCA buy: quality asset on a mild dip",
     "outcome": "Bought"
    },
@@ -55,7 +55,7 @@
     "symbol": "VTI",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.27,
+    "day_change_percent": 0.63,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -63,78 +63,91 @@
     "symbol": "LLY",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.53,
+    "day_change_percent": -0.29,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "WMT",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": 0.62,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.85,
+    "day_change_percent": -1.28,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
    },
    {
     "symbol": "BTC/USD",
     "signal": "buy",
-    "confidence": 0.85,
-    "day_change_percent": -1.42,
-    "why": "DCA buy: quality asset on a mild dip. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
+    "confidence": 0.82,
+    "day_change_percent": -0.99,
+    "why": "DCA buy: quality asset on a mild dip. Skipped: unable to guarantee broker-side protective stop placement for BTC/USD.",
     "outcome": "Skipped"
-   },
-   {
-    "symbol": "JPM",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": 1.1,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
    },
    {
     "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.62,
+    "day_change_percent": 0.51,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
+    "symbol": "JPM",
+    "signal": "buy",
+    "confidence": 0.85,
+    "day_change_percent": -1.43,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
+   },
+   {
     "symbol": "XOM",
     "signal": "buy",
-    "confidence": 1.0,
-    "day_change_percent": -5.32,
-    "why": "DCA buy: quality asset on a deep pullback. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
+    "confidence": 0.73,
+    "day_change_percent": -0.41,
+    "why": "DCA buy: quality asset on a mild dip. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
     "outcome": "Skipped"
    }
   ],
   "trades": [
    {
-    "date": "2026-12-11",
-    "symbol": "AAPL",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": 0.18,
-    "rules": "current"
-   },
-   {
-    "date": "2026-12-11",
-    "symbol": "GOOGL",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": 0.47,
-    "rules": "current"
-   },
-   {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "symbol": "MSFT",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": 0.16,
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.02,
+    "rules": "current"
+   },
+   {
+    "date": "2026-12-14",
+    "symbol": "WMT",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": 0.0,
+    "rules": "current"
+   },
+   {
+    "date": "2026-12-14",
+    "symbol": "JPM",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.03,
     "rules": "current"
    }
   ],
-  "positions": []
+  "positions": [
+   {
+    "symbol": "JPM",
+    "unrealized_pct": -0.03
+   },
+   {
+    "symbol": "MSFT",
+    "unrealized_pct": -0.02
+   },
+   {
+    "symbol": "WMT",
+    "unrealized_pct": 0.0
+   }
+  ]
  },
  "history": [
   {
@@ -568,6 +581,14 @@
    "cumulative_return_pct": -0.44,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-14",
+   "trades": 3,
+   "daily_return_pct": 0.0,
+   "cumulative_return_pct": -0.44,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
@@ -1321,6 +1342,30 @@
    "exit": "3 PM close-out",
    "status": "closed",
    "pnl_pct": 0.16,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "MSFT",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.02,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "WMT",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": 0.0,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-14",
+   "symbol": "JPM",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.03,
    "rules": "current"
   }
  ]
