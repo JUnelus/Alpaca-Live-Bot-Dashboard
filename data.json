@@ -1,27 +1,27 @@
 {
  "public": true,
- "generated_at": "2026-12-14T19:11:58+00:00",
+ "generated_at": "2026-12-14T20:04:41+00:00",
  "trading_day": "2026-12-14",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-14",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.02,
-  "cumulative_return_pct": -0.46,
-  "fee_share_pct": 73,
-  "open_positions": 3
+  "daily_return_pct": -0.025,
+  "cumulative_return_pct": -0.465,
+  "fee_share_pct": 72,
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 94,
+  "trades_total": 97,
   "wins": 41,
-  "win_rate_pct": 43.6,
-  "current_rules_trades": 50,
+  "win_rate_pct": 42.3,
+  "current_rules_trades": 53,
   "current_rules_stopouts": 4,
-  "current_rules_avg_pct": -0.2
+  "current_rules_avg_pct": -0.23
  },
  "today": {
   "run_at": "2026-12-14T15:34:06.040889+00:00",
@@ -112,42 +112,29 @@
    {
     "date": "2026-12-14",
     "symbol": "MSFT",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -1.06,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -1.6,
     "rules": "current"
    },
    {
     "date": "2026-12-14",
     "symbol": "WMT",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.25,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.27,
     "rules": "current"
    },
    {
     "date": "2026-12-14",
     "symbol": "JPM",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.87,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.67,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "JPM",
-    "unrealized_pct": -0.87
-   },
-   {
-    "symbol": "MSFT",
-    "unrealized_pct": -1.06
-   },
-   {
-    "symbol": "WMT",
-    "unrealized_pct": -0.25
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -585,10 +572,10 @@
   {
    "date": "2026-12-14",
    "trades": 3,
-   "daily_return_pct": -0.02,
-   "cumulative_return_pct": -0.46,
+   "daily_return_pct": -0.025,
+   "cumulative_return_pct": -0.465,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1347,25 +1334,25 @@
   {
    "date": "2026-12-14",
    "symbol": "MSFT",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -1.06,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -1.6,
    "rules": "current"
   },
   {
    "date": "2026-12-14",
    "symbol": "WMT",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.25,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.27,
    "rules": "current"
   },
   {
    "date": "2026-12-14",
    "symbol": "JPM",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.87,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.67,
    "rules": "current"
   }
  ]
