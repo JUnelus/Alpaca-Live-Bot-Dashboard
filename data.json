@@ -1,19 +1,19 @@
 {
  "public": true,
- "generated_at": "2026-12-14T20:04:41+00:00",
- "trading_day": "2026-12-14",
+ "generated_at": "2026-12-15T15:34:03+00:00",
+ "trading_day": "2026-12-15",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-14",
+  "day_finalized": false,
+  "last_run_day": "2026-12-15",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.025,
-  "cumulative_return_pct": -0.465,
-  "fee_share_pct": 72,
-  "open_positions": 0
+  "daily_return_pct": -0.005,
+  "cumulative_return_pct": -0.47,
+  "fee_share_pct": 73,
+  "open_positions": 3
  },
  "stats": {
   "trades_total": 97,
@@ -24,117 +24,130 @@
   "current_rules_avg_pct": -0.23
  },
  "today": {
-  "run_at": "2026-12-14T15:34:06.040889+00:00",
+  "run_at": "2026-12-15T15:33:52.124133+00:00",
   "market_filter_blocked": [],
   "decisions": [
    {
     "symbol": "AAPL",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": -0.07,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.84,
+    "day_change_percent": -0.93,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
    },
    {
     "symbol": "GOOGL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.41,
+    "day_change_percent": -0.05,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "MSFT",
+    "signal": "hold",
+    "confidence": 0.55,
+    "day_change_percent": 0.39,
+    "why": "Wait for better value entry",
+    "outcome": "Held"
+   },
+   {
+    "symbol": "VTI",
     "signal": "buy",
-    "confidence": 0.8,
-    "day_change_percent": -0.65,
+    "confidence": 0.72,
+    "day_change_percent": -0.31,
     "why": "DCA buy: quality asset on a mild dip",
     "outcome": "Bought"
    },
    {
-    "symbol": "VTI",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": 0.63,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
-   },
-   {
     "symbol": "LLY",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": -0.29,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.74,
+    "day_change_percent": -0.44,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
    },
    {
     "symbol": "WMT",
     "signal": "buy",
-    "confidence": 0.85,
-    "day_change_percent": -1.28,
-    "why": "DCA buy: quality asset on a mild dip",
-    "outcome": "Bought"
+    "confidence": 0.73,
+    "day_change_percent": -0.4,
+    "why": "DCA buy: quality asset on a mild dip. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
+    "outcome": "Skipped"
    },
    {
     "symbol": "BTC/USD",
     "signal": "buy",
-    "confidence": 0.82,
-    "day_change_percent": -0.99,
-    "why": "DCA buy: quality asset on a mild dip. Skipped: unable to guarantee broker-side protective stop placement for BTC/USD.",
+    "confidence": 0.97,
+    "day_change_percent": -2.01,
+    "why": "DCA buy: quality asset on a deep pullback. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
     "outcome": "Skipped"
    },
    {
     "symbol": "V",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": 0.51,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.85,
+    "day_change_percent": -1.09,
+    "why": "DCA buy: quality asset on a mild dip. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
+    "outcome": "Skipped"
    },
    {
     "symbol": "JPM",
     "signal": "buy",
-    "confidence": 0.85,
-    "day_change_percent": -1.43,
-    "why": "DCA buy: quality asset on a mild dip",
-    "outcome": "Bought"
+    "confidence": 0.84,
+    "day_change_percent": -1.02,
+    "why": "DCA buy: quality asset on a mild dip. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
+    "outcome": "Skipped"
    },
    {
     "symbol": "XOM",
     "signal": "buy",
-    "confidence": 0.73,
-    "day_change_percent": -0.41,
+    "confidence": 0.85,
+    "day_change_percent": -1.39,
     "why": "DCA buy: quality asset on a mild dip. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
     "outcome": "Skipped"
    }
   ],
   "trades": [
    {
-    "date": "2026-12-14",
-    "symbol": "MSFT",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": -1.6,
+    "date": "2026-12-15",
+    "symbol": "AAPL",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.02,
     "rules": "current"
    },
    {
-    "date": "2026-12-14",
-    "symbol": "WMT",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": -0.27,
+    "date": "2026-12-15",
+    "symbol": "VTI",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.01,
     "rules": "current"
    },
    {
-    "date": "2026-12-14",
-    "symbol": "JPM",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": -0.67,
+    "date": "2026-12-15",
+    "symbol": "LLY",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": 0.02,
     "rules": "current"
    }
   ],
-  "positions": []
+  "positions": [
+   {
+    "symbol": "AAPL",
+    "unrealized_pct": -0.02
+   },
+   {
+    "symbol": "LLY",
+    "unrealized_pct": 0.02
+   },
+   {
+    "symbol": "VTI",
+    "unrealized_pct": -0.01
+   }
+  ]
  },
  "history": [
   {
@@ -576,6 +589,14 @@
    "cumulative_return_pct": -0.465,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-15",
+   "trades": 3,
+   "daily_return_pct": -0.005,
+   "cumulative_return_pct": -0.47,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
@@ -1353,6 +1374,30 @@
    "exit": "3 PM close-out",
    "status": "closed",
    "pnl_pct": -0.67,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "AAPL",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.02,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "VTI",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.01,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-15",
+   "symbol": "LLY",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": 0.02,
    "rules": "current"
   }
  ]
