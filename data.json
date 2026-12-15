@@ -1,11 +1,11 @@
 {
  "public": true,
- "generated_at": "2026-12-15T19:11:05+00:00",
+ "generated_at": "2026-12-15T20:04:42+00:00",
  "trading_day": "2026-12-15",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-15",
   "positions_live": true
  },
@@ -13,13 +13,13 @@
   "daily_return_pct": -0.015,
   "cumulative_return_pct": -0.48,
   "fee_share_pct": 72,
-  "open_positions": 3
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 97,
-  "wins": 41,
-  "win_rate_pct": 42.3,
-  "current_rules_trades": 53,
+  "trades_total": 100,
+  "wins": 42,
+  "win_rate_pct": 42.0,
+  "current_rules_trades": 56,
   "current_rules_stopouts": 4,
   "current_rules_avg_pct": -0.23
  },
@@ -112,42 +112,29 @@
    {
     "date": "2026-12-15",
     "symbol": "AAPL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.13,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": 0.11,
     "rules": "current"
    },
    {
     "date": "2026-12-15",
     "symbol": "VTI",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.36,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.17,
     "rules": "current"
    },
    {
     "date": "2026-12-15",
     "symbol": "LLY",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.96,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.64,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "AAPL",
-    "unrealized_pct": -0.13
-   },
-   {
-    "symbol": "LLY",
-    "unrealized_pct": -0.96
-   },
-   {
-    "symbol": "VTI",
-    "unrealized_pct": -0.36
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -596,7 +583,7 @@
    "daily_return_pct": -0.015,
    "cumulative_return_pct": -0.48,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1379,25 +1366,25 @@
   {
    "date": "2026-12-15",
    "symbol": "AAPL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.13,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": 0.11,
    "rules": "current"
   },
   {
    "date": "2026-12-15",
    "symbol": "VTI",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.36,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.17,
    "rules": "current"
   },
   {
    "date": "2026-12-15",
    "symbol": "LLY",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.96,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.64,
    "rules": "current"
   }
  ]
