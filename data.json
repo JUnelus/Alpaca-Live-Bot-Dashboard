@@ -1,25 +1,25 @@
 {
  "public": true,
- "generated_at": "2026-12-17T19:09:36+00:00",
+ "generated_at": "2026-12-17T20:03:10+00:00",
  "trading_day": "2026-12-17",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-17",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.005,
-  "cumulative_return_pct": -0.495,
-  "fee_share_pct": 74,
-  "open_positions": 1
+  "daily_return_pct": -0.01,
+  "cumulative_return_pct": -0.5,
+  "fee_share_pct": 73,
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 103,
-  "wins": 44,
-  "win_rate_pct": 42.7,
-  "current_rules_trades": 59,
+  "trades_total": 104,
+  "wins": 45,
+  "win_rate_pct": 43.3,
+  "current_rules_trades": 60,
   "current_rules_stopouts": 4,
   "current_rules_avg_pct": -0.2
  },
@@ -112,18 +112,13 @@
    {
     "date": "2026-12-17",
     "symbol": "LLY",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": 0.14,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": 0.3,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "LLY",
-    "unrealized_pct": 0.14
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -585,10 +580,10 @@
   {
    "date": "2026-12-17",
    "trades": 1,
-   "daily_return_pct": -0.005,
-   "cumulative_return_pct": -0.495,
+   "daily_return_pct": -0.01,
+   "cumulative_return_pct": -0.5,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1419,9 +1414,9 @@
   {
    "date": "2026-12-17",
    "symbol": "LLY",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": 0.14,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": 0.3,
    "rules": "current"
   }
  ]
