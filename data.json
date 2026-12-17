@@ -1,6 +1,6 @@
 {
  "public": true,
- "generated_at": "2026-12-17T15:29:13+00:00",
+ "generated_at": "2026-12-17T17:08:37+00:00",
  "trading_day": "2026-12-17",
  "live_since": "2026-09-28",
  "status": {
@@ -114,14 +114,14 @@
     "symbol": "LLY",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": -0.02,
+    "pnl_pct": 0.11,
     "rules": "current"
    }
   ],
   "positions": [
    {
     "symbol": "LLY",
-    "unrealized_pct": -0.03
+    "unrealized_pct": 0.11
    }
   ]
  },
@@ -1421,7 +1421,7 @@
    "symbol": "LLY",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": -0.02,
+   "pnl_pct": 0.11,
    "rules": "current"
   }
  ]
