@@ -1,19 +1,19 @@
 {
  "public": true,
- "generated_at": "2026-12-17T20:03:10+00:00",
- "trading_day": "2026-12-17",
+ "generated_at": "2026-12-18T15:29:33+00:00",
+ "trading_day": "2026-12-18",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-17",
+  "day_finalized": false,
+  "last_run_day": "2026-12-18",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.01,
-  "cumulative_return_pct": -0.5,
-  "fee_share_pct": 73,
-  "open_positions": 0
+  "daily_return_pct": -0.005,
+  "cumulative_return_pct": -0.505,
+  "fee_share_pct": 74,
+  "open_positions": 1
  },
  "stats": {
   "trades_total": 104,
@@ -24,14 +24,14 @@
   "current_rules_avg_pct": -0.2
  },
  "today": {
-  "run_at": "2026-12-17T15:29:06.779388+00:00",
+  "run_at": "2026-12-18T15:29:21.999457+00:00",
   "market_filter_blocked": [],
   "decisions": [
    {
     "symbol": "AAPL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.25,
+    "day_change_percent": 1.78,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -39,7 +39,7 @@
     "symbol": "GOOGL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 3.74,
+    "day_change_percent": -0.07,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -47,7 +47,7 @@
     "symbol": "MSFT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 3.53,
+    "day_change_percent": 2.09,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -55,23 +55,23 @@
     "symbol": "VTI",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 2.22,
+    "day_change_percent": 0.68,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "LLY",
     "signal": "buy",
-    "confidence": 0.74,
-    "day_change_percent": -0.44,
-    "why": "DCA buy: quality asset on a mild dip",
+    "confidence": 1.0,
+    "day_change_percent": -2.19,
+    "why": "DCA buy: quality asset on a deep pullback",
     "outcome": "Bought"
    },
    {
     "symbol": "WMT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.18,
+    "day_change_percent": 1.3,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -79,7 +79,7 @@
     "symbol": "BTC/USD",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 2.89,
+    "day_change_percent": 0.79,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -87,7 +87,7 @@
     "symbol": "JPM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 2.13,
+    "day_change_percent": 0.91,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -95,7 +95,7 @@
     "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.56,
+    "day_change_percent": 1.43,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -103,22 +103,27 @@
     "symbol": "XOM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.99,
+    "day_change_percent": 1.45,
     "why": "Wait for better value entry",
     "outcome": "Held"
    }
   ],
   "trades": [
    {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "symbol": "LLY",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": 0.3,
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.03,
     "rules": "current"
    }
   ],
-  "positions": []
+  "positions": [
+   {
+    "symbol": "LLY",
+    "unrealized_pct": -0.03
+   }
+  ]
  },
  "history": [
   {
@@ -584,6 +589,14 @@
    "cumulative_return_pct": -0.5,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-18",
+   "trades": 1,
+   "daily_return_pct": -0.005,
+   "cumulative_return_pct": -0.505,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
@@ -1417,6 +1430,14 @@
    "exit": "3 PM close-out",
    "status": "closed",
    "pnl_pct": 0.3,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-18",
+   "symbol": "LLY",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.03,
    "rules": "current"
   }
  ]
