@@ -1,18 +1,18 @@
 {
  "public": true,
- "generated_at": "2026-12-18T20:03:45+00:00",
- "trading_day": "2026-12-18",
+ "generated_at": "2026-12-21T15:29:14+00:00",
+ "trading_day": "2026-12-21",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-18",
+  "day_finalized": false,
+  "last_run_day": "2026-12-21",
   "positions_live": true
  },
  "account": {
   "daily_return_pct": 0.0,
   "cumulative_return_pct": -0.5,
-  "fee_share_pct": 75,
+  "fee_share_pct": 77,
   "open_positions": 0
  },
  "stats": {
@@ -24,30 +24,34 @@
   "current_rules_avg_pct": -0.17
  },
  "today": {
-  "run_at": "2026-12-18T15:29:21.999457+00:00",
-  "market_filter_blocked": [],
+  "run_at": "2026-12-21T15:29:07.642078+00:00",
+  "market_filter_blocked": [
+   "LLY",
+   "WMT",
+   "BTC/USD"
+  ],
   "decisions": [
    {
     "symbol": "AAPL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.78,
+    "day_change_percent": 0.83,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "GOOGL",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": -0.07,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "sell",
+    "confidence": 1.0,
+    "day_change_percent": 4.58,
+    "why": "Take-profit trim after overextended rally. Skipped: no long position exists to sell.",
+    "outcome": "Skipped"
    },
    {
     "symbol": "MSFT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 2.09,
+    "day_change_percent": 2.74,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -55,39 +59,39 @@
     "symbol": "VTI",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.68,
+    "day_change_percent": 0.47,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "LLY",
-    "signal": "buy",
-    "confidence": 1.0,
-    "day_change_percent": -2.19,
-    "why": "DCA buy: quality asset on a deep pullback",
-    "outcome": "Bought"
+    "signal": "hold",
+    "confidence": 0.55,
+    "day_change_percent": -0.82,
+    "why": "Market filter: QQQ -0.46% at entry is below -0.3%; dip buy skipped",
+    "outcome": "Held"
    },
    {
     "symbol": "WMT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.3,
-    "why": "Wait for better value entry",
+    "day_change_percent": -1.39,
+    "why": "Market filter: QQQ -0.46% at entry is below -0.3%; dip buy skipped",
     "outcome": "Held"
    },
    {
     "symbol": "BTC/USD",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.79,
-    "why": "Wait for better value entry",
+    "day_change_percent": -2.94,
+    "why": "Market filter: QQQ -0.46% at entry is below -0.3%; dip buy skipped",
     "outcome": "Held"
    },
    {
     "symbol": "JPM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.91,
+    "day_change_percent": 0.24,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -95,7 +99,7 @@
     "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.43,
+    "day_change_percent": 0.54,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -103,21 +107,12 @@
     "symbol": "XOM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.45,
+    "day_change_percent": 0.95,
     "why": "Wait for better value entry",
     "outcome": "Held"
    }
   ],
-  "trades": [
-   {
-    "date": "2026-12-18",
-    "symbol": "LLY",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": 1.49,
-    "rules": "current"
-   }
-  ],
+  "trades": [],
   "positions": []
  },
  "history": [
@@ -592,6 +587,14 @@
    "cumulative_return_pct": -0.5,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-21",
+   "trades": 0,
+   "daily_return_pct": 0.0,
+   "cumulative_return_pct": -0.5,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
