@@ -1,12 +1,12 @@
 {
  "public": true,
- "generated_at": "2026-12-21T20:03:22+00:00",
- "trading_day": "2026-12-21",
+ "generated_at": "2026-12-22T15:29:48+00:00",
+ "trading_day": "2026-12-22",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-21",
+  "day_finalized": false,
+  "last_run_day": "2026-12-22",
   "positions_live": true
  },
  "account": {
@@ -24,34 +24,32 @@
   "current_rules_avg_pct": -0.17
  },
  "today": {
-  "run_at": "2026-12-21T15:29:07.642078+00:00",
+  "run_at": "2026-12-22T15:29:41.364844+00:00",
   "market_filter_blocked": [
-   "LLY",
-   "WMT",
-   "BTC/USD"
+   "VTI"
   ],
   "decisions": [
    {
     "symbol": "AAPL",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.83,
+    "day_change_percent": 0.68,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "GOOGL",
-    "signal": "sell",
-    "confidence": 1.0,
-    "day_change_percent": 4.58,
-    "why": "Take-profit trim after overextended rally. Skipped: no long position exists to sell.",
-    "outcome": "Skipped"
+    "signal": "hold",
+    "confidence": 0.55,
+    "day_change_percent": -0.09,
+    "why": "Wait for better value entry",
+    "outcome": "Held"
    },
    {
     "symbol": "MSFT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 2.74,
+    "day_change_percent": 0.56,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -59,39 +57,31 @@
     "symbol": "VTI",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.47,
-    "why": "Wait for better value entry",
+    "day_change_percent": -0.75,
+    "why": "Market filter: QQQ -1.35% at entry is below -0.3%; dip buy skipped",
     "outcome": "Held"
    },
    {
     "symbol": "LLY",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.82,
-    "why": "Market filter: QQQ -0.46% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": 0.36,
+    "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "WMT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -1.39,
-    "why": "Market filter: QQQ -0.46% at entry is below -0.3%; dip buy skipped",
+    "day_change_percent": 0.39,
+    "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "BTC/USD",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -2.94,
-    "why": "Market filter: QQQ -0.46% at entry is below -0.3%; dip buy skipped",
-    "outcome": "Held"
-   },
-   {
-    "symbol": "JPM",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": 0.24,
+    "day_change_percent": 0.89,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -99,7 +89,15 @@
     "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.54,
+    "day_change_percent": 1.35,
+    "why": "Wait for better value entry",
+    "outcome": "Held"
+   },
+   {
+    "symbol": "JPM",
+    "signal": "hold",
+    "confidence": 0.55,
+    "day_change_percent": 0.18,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -107,7 +105,7 @@
     "symbol": "XOM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 0.95,
+    "day_change_percent": 2.14,
     "why": "Wait for better value entry",
     "outcome": "Held"
    }
@@ -595,6 +593,14 @@
    "cumulative_return_pct": -0.5,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-22",
+   "trades": 0,
+   "daily_return_pct": 0.0,
+   "cumulative_return_pct": -0.5,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
