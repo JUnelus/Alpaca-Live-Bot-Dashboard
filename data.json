@@ -1,27 +1,27 @@
 {
  "public": true,
- "generated_at": "2026-12-23T19:09:23+00:00",
+ "generated_at": "2026-12-23T20:03:39+00:00",
  "trading_day": "2026-12-23",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-23",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": 0.005,
-  "cumulative_return_pct": -0.495,
-  "fee_share_pct": 78,
-  "open_positions": 2
+  "daily_return_pct": 0.0,
+  "cumulative_return_pct": -0.5,
+  "fee_share_pct": 77,
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 105,
-  "wins": 46,
-  "win_rate_pct": 43.8,
-  "current_rules_trades": 61,
+  "trades_total": 107,
+  "wins": 48,
+  "win_rate_pct": 44.9,
+  "current_rules_trades": 63,
   "current_rules_stopouts": 4,
-  "current_rules_avg_pct": -0.17
+  "current_rules_avg_pct": -0.14
  },
  "today": {
   "run_at": "2026-12-23T15:29:47.058211+00:00",
@@ -112,30 +112,21 @@
    {
     "date": "2026-12-23",
     "symbol": "GOOGL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": 0.4,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": 0.52,
     "rules": "current"
    },
    {
     "date": "2026-12-23",
     "symbol": "MSFT",
-    "exit": "Open",
-    "status": "open",
+    "exit": "3 PM close-out",
+    "status": "closed",
     "pnl_pct": 0.88,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "GOOGL",
-    "unrealized_pct": 0.4
-   },
-   {
-    "symbol": "MSFT",
-    "unrealized_pct": 0.88
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -629,10 +620,10 @@
   {
    "date": "2026-12-23",
    "trades": 2,
-   "daily_return_pct": 0.005,
-   "cumulative_return_pct": -0.495,
+   "daily_return_pct": 0.0,
+   "cumulative_return_pct": -0.5,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1479,16 +1470,16 @@
   {
    "date": "2026-12-23",
    "symbol": "GOOGL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": 0.4,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": 0.52,
    "rules": "current"
   },
   {
    "date": "2026-12-23",
    "symbol": "MSFT",
-   "exit": "Open",
-   "status": "open",
+   "exit": "3 PM close-out",
+   "status": "closed",
    "pnl_pct": 0.88,
    "rules": "current"
   }
