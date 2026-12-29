@@ -1,27 +1,27 @@
 {
  "public": true,
- "generated_at": "2026-12-29T19:09:09+00:00",
+ "generated_at": "2026-12-29T20:03:45+00:00",
  "trading_day": "2026-12-29",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-29",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.015,
-  "cumulative_return_pct": -0.515,
-  "fee_share_pct": 77,
-  "open_positions": 1
+  "daily_return_pct": -0.02,
+  "cumulative_return_pct": -0.52,
+  "fee_share_pct": 76,
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 107,
+  "trades_total": 108,
   "wins": 48,
-  "win_rate_pct": 44.9,
-  "current_rules_trades": 63,
+  "win_rate_pct": 44.4,
+  "current_rules_trades": 64,
   "current_rules_stopouts": 4,
-  "current_rules_avg_pct": -0.14
+  "current_rules_avg_pct": -0.15
  },
  "today": {
   "run_at": "2026-12-29T15:29:19.164687+00:00",
@@ -112,18 +112,13 @@
    {
     "date": "2026-12-29",
     "symbol": "GOOGL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.79,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.78,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "GOOGL",
-    "unrealized_pct": -0.79
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -641,10 +636,10 @@
   {
    "date": "2026-12-29",
    "trades": 1,
-   "daily_return_pct": -0.015,
-   "cumulative_return_pct": -0.515,
+   "daily_return_pct": -0.02,
+   "cumulative_return_pct": -0.52,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1507,9 +1502,9 @@
   {
    "date": "2026-12-29",
    "symbol": "GOOGL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.79,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.78,
    "rules": "current"
   }
  ]
