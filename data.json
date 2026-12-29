@@ -1,6 +1,6 @@
 {
  "public": true,
- "generated_at": "2026-12-29T15:29:25+00:00",
+ "generated_at": "2026-12-29T17:09:02+00:00",
  "trading_day": "2026-12-29",
  "live_since": "2026-09-28",
  "status": {
@@ -10,9 +10,9 @@
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.005,
-  "cumulative_return_pct": -0.505,
-  "fee_share_pct": 78,
+  "daily_return_pct": -0.01,
+  "cumulative_return_pct": -0.51,
+  "fee_share_pct": 77,
   "open_positions": 1
  },
  "stats": {
@@ -114,14 +114,14 @@
     "symbol": "GOOGL",
     "exit": "Open",
     "status": "open",
-    "pnl_pct": 0.0,
+    "pnl_pct": -0.45,
     "rules": "current"
    }
   ],
   "positions": [
    {
     "symbol": "GOOGL",
-    "unrealized_pct": 0.01
+    "unrealized_pct": -0.45
    }
   ]
  },
@@ -641,8 +641,8 @@
   {
    "date": "2026-12-29",
    "trades": 1,
-   "daily_return_pct": -0.005,
-   "cumulative_return_pct": -0.505,
+   "daily_return_pct": -0.01,
+   "cumulative_return_pct": -0.51,
    "note": "",
    "finalized": false
   }
@@ -1509,7 +1509,7 @@
    "symbol": "GOOGL",
    "exit": "Open",
    "status": "open",
-   "pnl_pct": 0.0,
+   "pnl_pct": -0.45,
    "rules": "current"
   }
  ]
