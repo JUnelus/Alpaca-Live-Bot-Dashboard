@@ -1,27 +1,27 @@
 {
  "public": true,
- "generated_at": "2026-12-30T19:09:36+00:00",
+ "generated_at": "2026-12-30T20:03:51+00:00",
  "trading_day": "2026-12-30",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": false,
+  "day_finalized": true,
   "last_run_day": "2026-12-30",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.03,
-  "cumulative_return_pct": -0.55,
-  "fee_share_pct": 74,
-  "open_positions": 3
+  "daily_return_pct": -0.035,
+  "cumulative_return_pct": -0.555,
+  "fee_share_pct": 73,
+  "open_positions": 0
  },
  "stats": {
-  "trades_total": 108,
+  "trades_total": 111,
   "wins": 48,
-  "win_rate_pct": 44.4,
-  "current_rules_trades": 64,
+  "win_rate_pct": 43.2,
+  "current_rules_trades": 67,
   "current_rules_stopouts": 4,
-  "current_rules_avg_pct": -0.15
+  "current_rules_avg_pct": -0.18
  },
  "today": {
   "run_at": "2026-12-30T15:29:17.885744+00:00",
@@ -112,42 +112,29 @@
    {
     "date": "2026-12-30",
     "symbol": "AAPL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.85,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.81,
     "rules": "current"
    },
    {
     "date": "2026-12-30",
     "symbol": "GOOGL",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.93,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.83,
     "rules": "current"
    },
    {
     "date": "2026-12-30",
     "symbol": "WMT",
-    "exit": "Open",
-    "status": "open",
-    "pnl_pct": -0.74,
+    "exit": "3 PM close-out",
+    "status": "closed",
+    "pnl_pct": -0.51,
     "rules": "current"
    }
   ],
-  "positions": [
-   {
-    "symbol": "AAPL",
-    "unrealized_pct": -0.85
-   },
-   {
-    "symbol": "GOOGL",
-    "unrealized_pct": -0.93
-   },
-   {
-    "symbol": "WMT",
-    "unrealized_pct": -0.74
-   }
-  ]
+  "positions": []
  },
  "history": [
   {
@@ -673,10 +660,10 @@
   {
    "date": "2026-12-30",
    "trades": 3,
-   "daily_return_pct": -0.03,
-   "cumulative_return_pct": -0.55,
+   "daily_return_pct": -0.035,
+   "cumulative_return_pct": -0.555,
    "note": "",
-   "finalized": false
+   "finalized": true
   }
  ],
  "trades": [
@@ -1547,25 +1534,25 @@
   {
    "date": "2026-12-30",
    "symbol": "AAPL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.85,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.81,
    "rules": "current"
   },
   {
    "date": "2026-12-30",
    "symbol": "GOOGL",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.93,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.83,
    "rules": "current"
   },
   {
    "date": "2026-12-30",
    "symbol": "WMT",
-   "exit": "Open",
-   "status": "open",
-   "pnl_pct": -0.74,
+   "exit": "3 PM close-out",
+   "status": "closed",
+   "pnl_pct": -0.51,
    "rules": "current"
   }
  ]
