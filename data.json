@@ -1,19 +1,19 @@
 {
  "public": true,
- "generated_at": "2026-12-29T20:03:45+00:00",
- "trading_day": "2026-12-29",
+ "generated_at": "2026-12-30T15:29:25+00:00",
+ "trading_day": "2026-12-30",
  "live_since": "2026-09-28",
  "status": {
   "automation_blocked": false,
-  "day_finalized": true,
-  "last_run_day": "2026-12-29",
+  "day_finalized": false,
+  "last_run_day": "2026-12-30",
   "positions_live": true
  },
  "account": {
-  "daily_return_pct": -0.02,
-  "cumulative_return_pct": -0.52,
+  "daily_return_pct": -0.01,
+  "cumulative_return_pct": -0.53,
   "fee_share_pct": 76,
-  "open_positions": 0
+  "open_positions": 3
  },
  "stats": {
   "trades_total": 108,
@@ -24,22 +24,22 @@
   "current_rules_avg_pct": -0.15
  },
  "today": {
-  "run_at": "2026-12-29T15:29:19.164687+00:00",
+  "run_at": "2026-12-30T15:29:17.885744+00:00",
   "market_filter_blocked": [],
   "decisions": [
    {
     "symbol": "AAPL",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": -0.03,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
+    "signal": "buy",
+    "confidence": 0.78,
+    "day_change_percent": -0.55,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
    },
    {
     "symbol": "GOOGL",
     "signal": "buy",
-    "confidence": 0.81,
-    "day_change_percent": -0.8,
+    "confidence": 0.8,
+    "day_change_percent": -0.73,
     "why": "DCA buy: quality asset on a mild dip",
     "outcome": "Bought"
    },
@@ -47,7 +47,7 @@
     "symbol": "MSFT",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.27,
+    "day_change_percent": 0.88,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -55,7 +55,7 @@
     "symbol": "VTI",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.19,
+    "day_change_percent": -0.06,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
@@ -63,36 +63,28 @@
     "symbol": "LLY",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.28,
-    "why": "Wait for better value entry",
-    "outcome": "Held"
-   },
-   {
-    "symbol": "WMT",
-    "signal": "hold",
-    "confidence": 0.55,
-    "day_change_percent": -0.09,
+    "day_change_percent": -0.21,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
     "symbol": "BTC/USD",
-    "signal": "buy",
-    "confidence": 0.96,
-    "day_change_percent": -1.9,
-    "why": "DCA buy: quality asset on a deep pullback. Skipped: unable to guarantee broker-side protective stop placement for BTC/USD.",
-    "outcome": "Skipped"
-   },
-   {
-    "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": -0.17,
+    "day_change_percent": 2.07,
     "why": "Wait for better value entry",
     "outcome": "Held"
    },
    {
-    "symbol": "JPM",
+    "symbol": "WMT",
+    "signal": "buy",
+    "confidence": 0.73,
+    "day_change_percent": -0.41,
+    "why": "DCA buy: quality asset on a mild dip",
+    "outcome": "Bought"
+   },
+   {
+    "symbol": "V",
     "signal": "hold",
     "confidence": 0.55,
     "day_change_percent": -0.06,
@@ -100,25 +92,62 @@
     "outcome": "Held"
    },
    {
-    "symbol": "XOM",
+    "symbol": "JPM",
     "signal": "hold",
     "confidence": 0.55,
-    "day_change_percent": 1.01,
+    "day_change_percent": -0.22,
     "why": "Wait for better value entry",
     "outcome": "Held"
+   },
+   {
+    "symbol": "XOM",
+    "signal": "buy",
+    "confidence": 0.72,
+    "day_change_percent": -0.35,
+    "why": "DCA buy: quality asset on a mild dip. Skipped: concurrent position cap reached (3/3 open); new BUY orders wait for a free slot.",
+    "outcome": "Skipped"
    }
   ],
   "trades": [
    {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
+    "symbol": "AAPL",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.0,
+    "rules": "current"
+   },
+   {
+    "date": "2026-12-30",
     "symbol": "GOOGL",
-    "exit": "3 PM close-out",
-    "status": "closed",
-    "pnl_pct": -0.78,
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.01,
+    "rules": "current"
+   },
+   {
+    "date": "2026-12-30",
+    "symbol": "WMT",
+    "exit": "Open",
+    "status": "open",
+    "pnl_pct": -0.0,
     "rules": "current"
    }
   ],
-  "positions": []
+  "positions": [
+   {
+    "symbol": "AAPL",
+    "unrealized_pct": -0.0
+   },
+   {
+    "symbol": "GOOGL",
+    "unrealized_pct": -0.01
+   },
+   {
+    "symbol": "WMT",
+    "unrealized_pct": -0.0
+   }
+  ]
  },
  "history": [
   {
@@ -640,6 +669,14 @@
    "cumulative_return_pct": -0.52,
    "note": "",
    "finalized": true
+  },
+  {
+   "date": "2026-12-30",
+   "trades": 3,
+   "daily_return_pct": -0.01,
+   "cumulative_return_pct": -0.53,
+   "note": "",
+   "finalized": false
   }
  ],
  "trades": [
@@ -1505,6 +1542,30 @@
    "exit": "3 PM close-out",
    "status": "closed",
    "pnl_pct": -0.78,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "AAPL",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.0,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "GOOGL",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.01,
+   "rules": "current"
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "WMT",
+   "exit": "Open",
+   "status": "open",
+   "pnl_pct": -0.0,
    "rules": "current"
   }
  ]
